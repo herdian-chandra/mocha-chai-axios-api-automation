@@ -1,0 +1,31 @@
+{
+  "name": "mocha-chai-axios-api-automation",
+  "version": "1.0.0",
+  "description": "API automation portfolio project using Mocha, Chai, and Axios",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha --recursive test/api/*.spec.js --timeout 10000",
+    "test:dev": "cross-env TARGET_ENV=development mocha --recursive test/api/*.spec.js --timeout 10000",
+    "test:staging": "cross-env TARGET_ENV=staging mocha --recursive test/api/*.spec.js --timeout 10000",
+    "test:report:dev": "cross-env TARGET_ENV=development mocha --recursive test/api/*.spec.js --timeout 10000 --reporter mochawesome --reporter-options reportDir=reports,reportFilename=mochawesome-report,overwrite=true,html=true,json=true",
+    "test:report:staging": "cross-env TARGET_ENV=staging mocha --recursive test/api/*.spec.js --timeout 10000 --reporter mochawesome --reporter-options reportDir=reports,reportFilename=mochawesome-report,overwrite=true,html=true,json=true"
+  },
+  "keywords": [
+    "qa",
+    "automation",
+    "api-testing",
+    "mocha",
+    "chai",
+    "axios",
+    "portfolio"
+  ],
+  "author": "Herdian Chandra",
+  "license": "",
+  "devDependencies": {
+    "axios": "^1.8.2",
+    "chai": "^4.5.0",
+    "cross-env": "^7.0.3",
+    "mocha": "^10.8.2",
+    "mochawesome": "^7.1.3"
+  }
+}
