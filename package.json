@@ -6,9 +6,7 @@
   "scripts": {
     "test": "mocha --recursive test/api/*.spec.js --timeout 10000",
     "test:dev": "cross-env TARGET_ENV=development mocha --recursive test/api/*.spec.js --timeout 10000",
-    "test:staging": "cross-env TARGET_ENV=staging mocha --recursive test/api/*.spec.js --timeout 10000",
-    "test:report:dev": "cross-env TARGET_ENV=development mocha --recursive test/api/*.spec.js --timeout 10000 --reporter mochawesome --reporter-options reportDir=reports,reportFilename=mochawesome-report,overwrite=true,html=true,json=true",
-    "test:report:staging": "cross-env TARGET_ENV=staging mocha --recursive test/api/*.spec.js --timeout 10000 --reporter mochawesome --reporter-options reportDir=reports,reportFilename=mochawesome-report,overwrite=true,html=true,json=true"
+    "test:report:dev": "cross-env TARGET_ENV=development mocha --recursive test/api/*.spec.js --timeout 10000 --reporter mochawesome --reporter-options reportDir=reports,reportFilename=mochawesome-report,overwrite=true,html=true,json=true"
   },
   "keywords": [
     "qa",
@@ -25,7 +23,7 @@
     "axios": "^1.8.2",
     "chai": "^4.5.0",
     "cross-env": "^7.0.3",
-    "mocha": "^10.8.2",
+    "mocha": "^11.3.0",
     "mochawesome": "^7.1.3"
   }
 }
